@@ -6,14 +6,45 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 </head>
 
-<body style="background-color: #f531b1;">
+<body class="main">
 
-    <div class="WIP">
-        <img src="images/WIP.png" alt="construction Work-in-progress sign">
-        <div id="countdown"></div>
+    <div class="choosing">
+        <p class="chosen_text">Choose your item:</p>
+        <img id="boat" src="images/boat.png">
+        <img id="spatula" src="images/spatula.png">
+        <img id="net" src="images/net.png">
     </div>
 
-    <!-- <script src="https://cdn.jsdelivr.net/npm/@tsparticles/confetti@3.9.1/tsparticles.confetti.bundle.min.js"></script> -->
+    <img id="puff" class="hidden meme" src="images/puff.png">
+    <img id="jelly" class="hidden meme" src="images/jelly.png">
+
+    <p class="work_text">
+        FK Subway, welcome to the Krusty Krab!<br>
+        Since you enjoy working so much, work for your own burger.<br>
+        <br>
+        Drag ingredients behind the curtain and when you think you're done, click the button.
+        <br>
+        (And also, try out different combinations ;))
+        <button class="work_button" onclick="checkBurger()">check</button>
+        <button class="reset_button" onclick="resetBurger()">reset</button>
+    </p>
+    <div id="allIngredients"></div>
+    <div id="curtain">
+        <p id="ingredients"></p>
+    </div>
+
+    <div id="missingIngredients"></div>
+
+    <div class="choosing2">
+        <img id="krabby_patty" src="images/krabby_patty.png">
+    </div>
+
+    <img id="trippy" class="hidden" src="images/trippy.png">
+
+    <img id="bday" class="hidden" src="images/bday.png">
+    <div id="countdown" class="hidden">SEE U IN JANUARY<br>(or summer)</div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tsparticles/confetti@3.9.1/tsparticles.confetti.bundle.min.js"></script>
     <script src="script.js"></script>
 
 </body>
