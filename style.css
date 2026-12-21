@@ -128,7 +128,7 @@
 #bun {
     width: 20%;
     top: 72%;
-    left: 92%;
+    left: 94%;
     transform: translateX(-50%);
 }
 
@@ -192,7 +192,7 @@
     width: 10%;
     height: 20%;
     top: 80%;
-    left: 18%;
+    left: 20%;
     transform: translateX(-50%);
     z-index: 1;
 }
@@ -201,7 +201,7 @@
     width: 10%;
     height: 20%;
     top: 80%;
-    left: 2%;
+    left: 4%;
     transform: translateX(-50%);
     z-index: 1;
 }
@@ -210,7 +210,7 @@
     width: 10%;
     height: 20%;
     top: 80%;
-    left: 10%;
+    left: 12%;
     transform: translateX(-50%);
     z-index: 1;
 }
